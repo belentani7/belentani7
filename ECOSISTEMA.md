@@ -4,20 +4,20 @@ Algunos repositorios de esta cuenta no se explican solos. Un router sin registro
 un portal 3D sin la obra detrás es una demo; tres webs del mismo universo compiten por el mismo
 clic. Este fichero dice qué va con qué y cuál es la puerta de entrada de cada grupo.
 
-Enlaces comprobados con `curl` el 2026-11-16. Los marcados *privado* no tienen URL pública.
+Los enlaces públicos apuntan a las páginas de entrada. Los marcados *privado* no tienen URL pública.
 
 ## 1. Universo del artista
 
 | Pieza | Rol | Enlace |
 |---|---|---|
-| `belentani.es` | Puerta principal: galaxia, catálogo musical, lore | https://belentani.es |
-| `omega-web` | La versión estática de Omega | https://belentani7.github.io/omega-web/ |
-| `belentani-omega-immersive-portal` | La versión experiencial: se entra en un espacio | https://belentani-omega-immersive-portal.vercel.app |
+| `belentani.es` | Portada editorial del artista | https://www.belentani.es/ |
+| `omega-web` | La versión estática de Omega | https://www.belentani.es/omega-web/ |
+| `belentani-omega-immersive-portal` | La versión experiencial: se entra en un espacio | Sin portal público verificado |
 | `belentani-studio-motion` | Componentes cinéticos del mismo mundo *privado* | — |
 | `belentani-visual-engine` | Escenas Three.js desde el lore *privado* | — |
 | `hbo-noir-icons` | Sistema visual del universo | repo |
 | `premium-effects-registry` | Registro de efectos que consumen las otras piezas | repo |
-| `kepler` | Estudio WebGL medido: 200.000 partículas | https://belentani7.github.io/kepler/ |
+| `kepler` | Estudio WebGL medido: 200.000 partículas | [Código fuente](https://github.com/belentani7/kepler) |
 
 **Por qué van juntos:** el README de este perfil ya declara que Studio Motion y Visual Engine son
 «two complementary tools» del mismo mundo. Los demás son entradas distintas a ese mundo: quien
@@ -30,10 +30,10 @@ tres proyectos a medias en vez de uno grande.
 
 | Pieza | Rol | Enlace |
 |---|---|---|
-| `belentani-judas-web` | Interfaz y sistema narrativo de la era | https://belentani7.github.io/belentani-judas-web/ |
+| `belentani-judas-web` | Archivo Omega Core; no es la entrada principal al relato | https://www.belentani.es/belentani-judas-web/ |
 | `judas-experience-unificado` | La obra reunida en una sola experiencia | repo |
 | `BELENTANI-JUDAS-ERA-FULLSTACK` | **Marcador de posición**, no proyecto | https://belentani7.github.io/BELENTANI-JUDAS-ERA-FULLSTACK/ |
-| `belentani.es` | El canon editorial en cuatro capítulos | https://belentani.es |
+| `belentani.es` | Portada editorial; relato en Judas Experience | https://judas-experience.vercel.app/ |
 
 **Por qué van juntos:** `judas-experience-unificado` unifica; `belentani-judas-web` es la cara;
 el «FULLSTACK» es una portada de 564 bytes que declara la obra y no la implementa.
@@ -64,10 +64,10 @@ el registro necesita que alguien lo consulte.
 
 | Pieza | Rol | Enlace |
 |---|---|---|
-| `open-school` | 5.639 páginas de currículum abierto | https://belentani7.github.io/open-school/ |
-| `aprende-brasil` | 205 módulos de alfabetización en portugués | repo (sin demo) |
-| `ManosAbiertas` | El caso de Barcelona: cursos y CV para migrantes | repo |
-| `secure-t` | Formación en ciberseguridad y gobernanza de IA | repo |
+| `open-school` | 5.639 páginas de currículum abierto | https://www.belentani.es/open-school/ |
+| `aprende-brasil` | Alfabetización en portugués | https://aprende-brasil.vercel.app/ |
+| `ManosAbiertas` | El caso de Barcelona: cursos y recursos para migrantes | https://www.belentani.es/ManosAbiertas/ |
+| `secure-t` | Formación en ciberseguridad y gobernanza de IA | [Portada estática](https://www.belentani.es/secure-t/) |
 
 **Por qué van juntos:** comparten la misma tesis (conocimiento que ya existe, convertido en una ruta
 que alguien puede recorrer hoy, sin pagar y sin dar datos). Por separado parecen cuatro webs
@@ -79,7 +79,7 @@ educativas sueltas; juntos son un currículum con un caso local.
 
 | Pieza | Rol | Enlace |
 |---|---|---|
-| `Cruzando-el-charco` | 72 recursos para personas LGTBIQ+ migrantes, 11 idiomas, sin JS | https://belentani7.github.io/Cruzando-el-charco/ |
+| `Cruzando-el-charco` | 72 recursos para personas LGTBIQ+ migrantes, 11 idiomas, sin JS | https://www.belentani.es/Cruzando-el-charco/ |
 | `trama-trans-bcn` | Apoyo oficial a personas trans, con salida rápida | repo |
 
 **Por qué van juntos:** mismo público, misma ciudad, misma regla de privacidad (sin cookies, sin

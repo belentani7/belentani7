@@ -3,14 +3,14 @@
 No son cuatro webs de cursos. Son la misma tesis aplicada cuatro veces: **el conocimiento ya existe;
 lo que falta es una ruta que una persona real pueda recorrer hoy, sin pagar y sin dar sus datos**.
 
-Estado comprobado con `curl` y con la API el 2026-11-16.
+Entradas públicas de las cuatro propuestas educativas.
 
 | Institución | Qué enseña | Alcance | Entrada |
 |---|---|---|---|
-| **open-school** | Currículum abierto completo | 5.639 páginas HTML (lecciones, módulos, rutas) | https://belentani7.github.io/open-school/ — 200 |
-| **ManosAbiertas** | Cursos, CV y recursos para migrantes en Barcelona | 832 páginas | https://manos-abiertas-rho.vercel.app |
-| **aprende-brasil** | Alfabetización en portugués brasileño | 205 módulos × 5 etapas (alfabetización, informática, matemáticas, …) | sin demo pública: React estático que se sirve desde el repo |
-| **secure-t** | Ciberseguridad, IA responsable y gobernanza | 28 páginas HTML, laboratorios y tests | sin demo pública: se sirve desde el repo |
+| **open-school** | Currículum abierto completo | 5.639 páginas HTML (lecciones, módulos, rutas) | https://www.belentani.es/open-school/ |
+| **ManosAbiertas** | Cursos, CV y recursos para migrantes en Barcelona | 832 páginas | https://www.belentani.es/ManosAbiertas/ |
+| **aprende-brasil** | Alfabetización en portugués brasileño | 205 módulos × 5 etapas (alfabetización, informática, matemáticas, …) | https://aprende-brasil.vercel.app/ |
+| **secure-t** | Ciberseguridad, IA responsable y gobernanza | 28 páginas HTML, laboratorios y tests | [Portada estática](https://www.belentani.es/secure-t/) |
 
 ## La carta
 
@@ -42,8 +42,7 @@ facultades, y comparten la misma promesa: entrar sin pedir permiso a nadie.
 1. **Escrito igual en las cuatro**: la carta de cinco reglas, o se cumple o no se dice.
 2. **Un índice único**: un solo enlace que liste las cuatro y diga por dónde empezar. Hoy es este
    fichero; debería estar también en la portada de cada repo.
-3. **Demo para `aprende-brasil` y `secure-t`**: dos de las cuatro no se pueden recorrer sin clonar
-   el repositorio, y una institución sin puerta abierta es un folleto.
+3. **Conectar las cuatro portadas**: mantener enlaces públicos directos sin confundir los sitios estáticos con sus repositorios.
 
 Ninguna de las tres se resuelve con metadata: son ediciones de README, un deploy de Pages y un
 enlace. Eso queda fuera de lo que este perfil puede arreglar por API.
