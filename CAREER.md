@@ -21,14 +21,14 @@ For an interview, collaboration or technical review: [belentani7studio@proton.co
 | [Meta-Skill](https://github.com/belentani7/meta-skill) | Python, model routing, abstention, evaluation design | Offline heuristic routing and evaluation harness; no guaranteed savings |
 | [SAFE-EXEC](https://github.com/belentani7/safe-exec) | Threat modeling, static analysis, signed decisions, adversarial testing | Research prototype; distributed production security is not established |
 | [Belentani CV Studio](https://github.com/belentani7/Belentani.cv-ai) | TypeScript, local-first UX, validation, multilingual document workflows | CV editing and guidance; no hiring or ATS guarantees |
-| [ManosAbiertas](https://github.com/belentani7/ManosAbiertas) | Accessible education, internationalization and digital inclusion | Free learning resource; no accreditation or measured community impact claimed |
+| ManosAbiertas | Accessible education, internationalization and digital inclusion | Community project; active outreach deferred until its open security review is resolved |
 
 ## A 15-minute technical review
 
 1. Read the portfolio's evaluation lab section: discuss precision, recall, F1, undefined ratios and how synthetic labels differ from real moderation data.
 2. Read Meta-Skill's evaluation methodology: discuss abstention, coverage, calibration and when a heuristic should defer to a human.
 3. Review SAFE-EXEC's threat model and limitations: distinguish a signed decision from a security guarantee.
-4. Choose one community product (CV Studio or ManosAbiertas) and identify an accessibility or localization improvement.
+4. Choose CV Studio and identify an accessibility or localization improvement.
 
 The linked repositories document commands for reproducing checks. The claims here describe documented implementations, not newly executed benchmarks or verified live deployments.
 
@@ -36,7 +36,7 @@ The linked repositories document commands for reproducing checks. The claims her
 
 Small, concrete contributions are welcome: a reproducible bug report, an accessibility review, a translation correction, an evaluation edge case or a conversation about a real user need. Use the relevant repository's Issues tab where available. Do not send sensitive datasets, secrets or personal records.
 
-For Barcelona community organizations: the ManosAbiertas learning material and CV Studio are starting points for discussing practical digital-skills workshops. No partnership or event is implied until agreed.
+For Barcelona community organizations: CV Studio is a starting point for discussing practical digital-skills workshops. ManosAbiertas outreach should wait until the open security review is resolved. No partnership or event is implied until agreed.
 
 ## Español
 
