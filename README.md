@@ -26,7 +26,7 @@ Start with the [career and collaboration guide](./CAREER.md), which maps five pu
 - [Evaluation lab and engineering portfolio](https://github.com/belentani7/belentani-portfolio) — evaluation metrics, React and Java.
 - [Meta-Skill](https://github.com/belentani7/meta-skill) — offline task routing, abstention and evaluation.
 - [SAFE-EXEC](https://github.com/belentani7/safe-exec) — security research, signed evidence and adversarial tests.
-- [CV Studio](https://github.com/belentani7/Belentani.cv-ai) and [ManosAbiertas](https://github.com/belentani7/ManosAbiertas) — local-first UX, multilingual learning and digital inclusion.
+- [CV Studio](https://github.com/belentani7/Belentani.cv-ai) — local-first UX and multilingual document workflows. ManosAbiertas remains a community project pending a security review before active outreach.
 
 For roles, interviews or concrete collaboration proposals: [belentani7studio@proton.com](mailto:belentani7studio@proton.com).
 
