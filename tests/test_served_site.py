@@ -15,6 +15,7 @@ from __future__ import annotations
 import contextlib
 import email.message
 import importlib.util
+import os
 import socket
 import sys
 import threading
@@ -166,7 +167,7 @@ class ServerCliTests(unittest.TestCase):
         self.assertEqual(code, 2)
 
     def test_help_lists_usage(self) -> None:
-        with open("/dev/null", "w", encoding="utf-8") as sink:
+        with open(os.devnull, "w", encoding="utf-8") as sink:
             with contextlib.redirect_stdout(sink), self.assertRaises(SystemExit) as raised:
                 serve_docs.main(["--help"])
         self.assertEqual(raised.exception.code, 0)

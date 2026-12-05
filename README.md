@@ -1,6 +1,6 @@
 # Pedro Belentani · `belentani7`
 
-[Artist website](https://www.belentani.es/) · [Judas Experience](https://judas-experience.vercel.app/) · [Zion](https://www.belentani.es/zion/)
+[Artist website](https://www.belentani.es/) | [Engineering portfolio](https://www.belentani.es/belentani-portfolio/) · [Judas Experience](https://judas-experience.vercel.app/) · [Zion](https://www.belentani.es/zion/)
 
 **Education and community**  
 [Open School](https://www.belentani.es/open-school/) · [Cruzando el Charco](https://www.belentani.es/Cruzando-el-charco/) · [Manos Abiertas](https://www.belentani.es/ManosAbiertas/) · [Aprende Brasil](https://aprende-brasil.vercel.app/)
