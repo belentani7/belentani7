@@ -15,6 +15,21 @@ tools. São Paulo · Barcelona · TypeScript · Python.
 
 ![Profile metrics generated from the GitHub API](assets/profile-stats.svg)
 
+## Professional opportunities
+
+**Open to work and technical collaboration · Barcelona / remote**
+
+Applied AI & LLM evaluation · Trust & Safety · Human–AI interaction · Python / TypeScript · accessible digital products.
+
+Start with the [career and collaboration guide](./CAREER.md), which maps five public projects to practical skills, reproducible review steps and their limitations.
+
+- [Evaluation lab and engineering portfolio](https://github.com/belentani7/belentani-portfolio) — evaluation metrics, React and Java.
+- [Meta-Skill](https://github.com/belentani7/meta-skill) — offline task routing, abstention and evaluation.
+- [SAFE-EXEC](https://github.com/belentani7/safe-exec) — security research, signed evidence and adversarial tests.
+- [CV Studio](https://github.com/belentani7/Belentani.cv-ai) and [ManosAbiertas](https://github.com/belentani7/ManosAbiertas) — local-first UX, multilingual learning and digital inclusion.
+
+For roles, interviews or concrete collaboration proposals: [belentani7studio@proton.com](mailto:belentani7studio@proton.com).
+
 ## Artist universe
 
 **[Belentani](https://www.belentani.es/)** is the artist homepage. **[Judas Experience](https://judas-experience.vercel.app/)** is the narrative site; **[Zion](https://www.belentani.es/zion/)** is a separate interactive WebGL piece. The same world has two complementary tools: the private Belentani Studio Motion project develops kinetic components, while the private Belentani Visual Engine project explores procedural Three.js scenes from lore and code. Its source is not publicly accessible.
