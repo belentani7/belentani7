@@ -9,7 +9,9 @@ Artist, composer and creative technologist · AI systems and Trust & Safety proj
 
 I compose music and build the digital worlds around it. My artist practice joins voice, narrative,
 motion and WebGL; my engineering work spans agent systems, evaluation gates, local LLMs and MCP
-tools. São Paulo · Barcelona · TypeScript · Python.
+tools. São Paulo · Barcelona · TypeScript · Python · Java.
+
+**ES ·** Ingeniero de IA y backend Java: puertas de evaluación, Trust & Safety y agentes auditables, con experiencias creativas en WebGL.
 
 <img src="./assets/hero-2026.svg" alt="Pedro Belentani editorial banner presenting auditable AI systems, evaluation gates, and creative engineering interfaces." width="1280" height="420">
 
@@ -19,7 +21,7 @@ tools. São Paulo · Barcelona · TypeScript · Python.
 
 **Open to work and technical collaboration · Barcelona / remote**
 
-Applied AI & LLM evaluation · Trust & Safety · Human–AI interaction · Python / TypeScript · accessible digital products.
+Applied AI & LLM evaluation · Trust & Safety · Human–AI interaction · Python / TypeScript / Java · accessible digital products.
 
 Start with the [career and collaboration guide](./CAREER.md), which maps five public projects to practical skills, reproducible review steps and their limitations.
 
@@ -93,6 +95,10 @@ Procedural WebGL2 galaxy with GLSL shaders, opt-in 432 Hz audio and GPU-aware qu
 - Source: https://github.com/belentani7/vibe-engine
 - [Live demo](https://belentani7.github.io/vibe-engine/) · [Vercel](https://vibe-engine-chi.vercel.app)
 
+### 10 — belentani-java-platform
+Java 21 / Spring Boot 3 backend: JPA entities and repositories, a read-only catalog API (`/api/v1/catalog`), security and CORS configuration, Actuator health and a container build. `mvn -B verify` runs 5 tests; the default profile binds an in-memory H2 database to localhost, and user or content administration is not exposed.
+- Source: https://github.com/belentani7/belentani-java-platform
+
 Private experiments, prototypes, scripts and internal counts are not included as public-product evidence.
 
 ## Writing & evidence
@@ -119,7 +125,7 @@ on drift. The same checks run in CI on every push.
 
 ## Stack
 
-`TypeScript` `Python` `React 19` `Next.js` `Vite` `Tailwind` `Three.js` `Node.js` `Express` `FastAPI`
+`Java 21` `Spring Boot 3` `JPA` `Maven` `TypeScript` `Python` `React 19` `Next.js` `Vite` `Tailwind` `Three.js` `Node.js` `Express` `FastAPI`
 `tRPC 11` `PostgreSQL` `MySQL` `Drizzle` `Docker` `GitHub Actions` `Vercel` `MCP`
 
 No third-party stats widgets, no visitor counters, no external tracking images. One local SVG cover;
