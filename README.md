@@ -1,9 +1,9 @@
 # Pedro Belentani · `belentani7`
 
-[Artist website](https://www.belentani.es/) | [Engineering portfolio](https://www.belentani.es/belentani-portfolio/) · [Judas Experience](https://judas-experience.vercel.app/) · [Zion](https://www.belentani.es/zion/)
+[Artist Universe (WebGL)](https://belentani-artist-universe-1069303042759.europe-southwest1.run.app/) | [Engineering portfolio](https://www.belentani.es/belentani-portfolio/) · [Judas Experience](https://judas-experience.vercel.app/) · [Zion](https://www.belentani.es/zion/)
 
 **Education and community**  
-[Open School](https://www.belentani.es/open-school/) · [Cruzando el Charco](https://www.belentani.es/Cruzando-el-charco/) · [Manos Abiertas](https://www.belentani.es/ManosAbiertas/) · [Aprende Brasil](https://aprende-brasil.vercel.app/)
+[Educación Abierta](https://belentani-educacion-abierta-1069303042759.europe-southwest1.run.app/) · [Open School](https://www.belentani.es/open-school/) · [Cruzando el Charco](https://www.belentani.es/Cruzando-el-charco/) · [Manos Abiertas](https://www.belentani.es/ManosAbiertas/) · [Aprende Brasil](https://aprende-brasil.vercel.app/)
 
 Artist, composer and creative technologist · AI systems and Trust & Safety projects
 
@@ -34,7 +34,7 @@ For roles, interviews or concrete collaboration proposals: [belentani7studio@pro
 
 ## Artist universe
 
-**[Belentani](https://www.belentani.es/)** is the artist homepage. **[Judas Experience](https://judas-experience.vercel.app/)** is the narrative site; **[Zion](https://www.belentani.es/zion/)** is a separate interactive WebGL piece. The same world has two complementary tools: the private Belentani Studio Motion project develops kinetic components, while the private Belentani Visual Engine project explores procedural Three.js scenes from lore and code. Its source is not publicly accessible.
+**[Belentani Artist Universe](https://belentani-artist-universe-1069303042759.europe-southwest1.run.app/)** brings together the music, visuals and interactive galaxy. **[Judas Experience](https://judas-experience.vercel.app/)** is the narrative site; **[Zion](https://www.belentani.es/zion/)** is a separate interactive WebGL piece. The same world has two complementary tools: the private Belentani Studio Motion project develops kinetic components, while the private Belentani Visual Engine project explores procedural Three.js scenes from lore and code. Its source is not publicly accessible.
 
 Not every project here stands alone. [ECOSISTEMA.md](./ECOSISTEMA.md) groups the six clusters that
 only make sense read together — the three entrances to Omega, the Judas canon, the router and the
