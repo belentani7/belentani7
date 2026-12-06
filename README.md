@@ -88,6 +88,11 @@ Static educational catalogue. On 18 November 2026, Git tracked 440 HTML files, w
 - Source: https://github.com/belentani7/open-school
 - [Open the educational catalogue](https://www.belentani.es/open-school/)
 
+### 09 — vibe-engine
+Procedural WebGL2 galaxy with GLSL shaders, opt-in 432 Hz audio and GPU-aware quality tiers. CI runs 17 web tests, 16 Java tests and a production build; live on GitHub Pages and Vercel. The Java 21 API is buildable and containerized but not publicly hosted.
+- Source: https://github.com/belentani7/vibe-engine
+- [Live demo](https://belentani7.github.io/vibe-engine/) · [Vercel](https://vibe-engine-chi.vercel.app)
+
 Private experiments, prototypes, scripts and internal counts are not included as public-product evidence.
 
 ## Writing & evidence
@@ -132,7 +137,7 @@ subtitles, CV reading, palette extraction.
 This showcase is a local demo over repository files: **not a verified live deployment**. Some pieces
 stay private, archived or experimental and are deliberately excluded from the public catalogue.
 
-*Made in Barcelona · Built with AI agents · project licences vary · Updated: 2026-11-18*
+*Made in Barcelona · Built with AI agents · project licences vary · Updated: 2026-12-06*
 
 ## Verification
 
