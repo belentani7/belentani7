@@ -12,6 +12,10 @@ Entradas públicas de las cuatro propuestas educativas.
 | **aprende-brasil** | Alfabetización en portugués brasileño | 205 módulos × 5 etapas (alfabetización, informática, matemáticas, …) | https://aprende-brasil.vercel.app/ |
 | **secure-t** | Ciberseguridad, IA responsable y gobernanza | 28 páginas HTML, laboratorios y tests | [Portada estática](https://www.belentani.es/secure-t/) |
 
+## Língua Aberta
+
+[Abrir el catálogo de Língua Aberta](https://lingua-aberta.vercel.app/campus/itinerarios/cursos-completos.html): tres itinerarios para estudiar falsos amigos portugués–español, catalán A1 o español académico.
+
 ## La carta
 
 Lo que las cuatro comparten y lo que no:
