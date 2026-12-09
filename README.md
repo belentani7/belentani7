@@ -3,7 +3,7 @@
 [Artist Universe (WebGL)](https://belentani-artist-universe-1069303042759.europe-southwest1.run.app/) | [Engineering portfolio](https://www.belentani.es/belentani-portfolio/) · [Judas Experience](https://judas-experience.vercel.app/) · [Zion](https://www.belentani.es/zion/)
 
 **Education and community**  
-[Educación Abierta](https://belentani-educacion-abierta-1069303042759.europe-southwest1.run.app/) · [Open School](https://www.belentani.es/open-school/) · [Cruzando el Charco](https://www.belentani.es/Cruzando-el-charco/) · [Manos Abiertas](https://www.belentani.es/ManosAbiertas/) · [Aprende Brasil](https://aprende-brasil.vercel.app/)
+[Educación Abierta](https://belentani-educacion-abierta-1069303042759.europe-southwest1.run.app/) · [Open School](https://www.belentani.es/open-school/) · [Cruzando el Charco](https://www.belentani.es/Cruzando-el-charco/) · [Manos Abiertas](https://www.belentani.es/ManosAbiertas/) · [Aprende Brasil](https://aprende-brasil.vercel.app/) · [Língua Aberta: course catalogue](https://lingua-aberta.vercel.app/campus/itinerarios/cursos-completos.html)
 
 Artist, composer and creative technologist · AI systems and Trust & Safety projects
 
@@ -53,7 +53,7 @@ Interactive Three.js WebGL2 living cosmos with real-time GLSL bioelectric shader
 ### 01 — belentani.es
 Artist website and experimental interactive narrative. Active work in progress; experience and navigation are still being reviewed.
 - Source: https://github.com/belentani7/belentani.es
-- [Artist homepage](https://www.belentani.es/) · [Artist project page](https://www.belentani.es/belentani.es/)
+- [Artist website](https://belentanies.vercel.app/) · [Ecosystem portal](https://www.belentani.es/) · [Repository documentation](https://www.belentani.es/belentani.es/)
 
 ### 02 — meta-skill
 Offline Python heuristic router for agent tasks. A small browser demo can classify text locally; it does not invoke a language model or guarantee savings.
