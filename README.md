@@ -5,11 +5,11 @@
 **Education and community**  
 [Educación Abierta](https://belentani-educacion-abierta-1069303042759.europe-southwest1.run.app/) · [Open School](https://www.belentani.es/open-school/) · [Cruzando el Charco](https://www.belentani.es/Cruzando-el-charco/) · [Manos Abiertas](https://www.belentani.es/ManosAbiertas/) · [Aprende Brasil](https://aprende-brasil.vercel.app/) · [Língua Aberta: course catalogue](https://lingua-aberta.vercel.app/campus/itinerarios/cursos-completos.html)
 
-Artist, composer and creative technologist · AI systems and Trust & Safety projects
+**Applied AI · LLM Evaluation · Human–AI Interaction · Trust & Safety · Creative Technology**
 
-I compose music and build the digital worlds around it. My artist practice joins voice, narrative,
-motion and WebGL; my engineering work spans agent systems, evaluation gates, local LLMs and MCP
-tools. São Paulo · Barcelona · TypeScript · Python · Java.
+I am an independent artist, composer and creative technologist based in Barcelona. I build digital products at the intersection of applied AI, evaluation, trustworthy agent systems and immersive creative experiences. My work spans Python, TypeScript, Java, WebGL, accessible interfaces and multilingual educational tools.
+
+São Paulo · Barcelona · Portuguese / Spanish / Catalan / English
 
 **ES ·** Ingeniero de IA y backend Java: puertas de evaluación, Trust & Safety y agentes auditables, con experiencias creativas en WebGL.
 
@@ -88,7 +88,7 @@ Java 21 / Spring Boot · WebGL2 / Three.js · GLSL · React / TypeScript · Pyth
 | entrenador-jorge-bcn | [GitHub](https://github.com/belentani7/entrenador-jorge-bcn) | [Open website](https://belentani.es/entrenador-jorge-bcn/) |
 | assurance-pvcu | [GitHub](https://github.com/belentani7/assurance-pvcu) | [Open website](https://belentani.es/assurance-pvcu/) |
 
-**Link check — 2026-12-14:** 30 of 50 configured public project homepages returned HTTP 200. Other endpoints were not confirmed by this check. HTTP availability is not a functional, security or production-readiness certification. Private and archived repositories are excluded.
+**Previous link check — 2026-12-14:** 30 of 50 configured public project homepages returned HTTP 200. Other endpoints were not confirmed by this check. HTTP availability is not a functional, security or production-readiness certification. Private and archived repositories are excluded.
 <!-- BELENTANI-PORTFOLIO-2026 END -->
 
 ## Professional opportunities
@@ -179,15 +179,15 @@ Private experiments, prototypes, scripts and internal counts are not included as
 
 Project descriptions are scoped to what the repositories and dated checks support. Deployment status, a unit test and a README measurement are different kinds of evidence.
 
-- Engineering evidence: ./docs/engineering-evidence-2026-10-29.md — commit counts, review windows and
+- Engineering evidence: [Engineering evidence](./docs/engineering-evidence-2026-10-29.md) — commit counts, review windows and
   the limits of what activity metrics measure.
-- Profile archive: ./docs/profile-archive-2026-10-29.md — previous versions of this page.
-- Product sheet: ./plataforma/FICHA.md — measured scope, stack and known gaps.
-- Doctrine: ./BIBLIA.md — vision, mission, rules and design tokens.
-- Living Machine: ./docs/living-machine/index.html — browser tools that run on repository files, with
+- Profile archive: [Profile archive](./docs/profile-archive-2026-10-29.md) — previous versions of this page.
+- Product sheet: [Product sheet](./plataforma/FICHA.md) — measured scope, stack and known gaps.
+- Doctrine: [Doctrine](./BIBLIA.md) — vision, mission, rules and design tokens.
+- Living Machine: [Living Machine](./docs/living-machine/index.html) — browser tools that run on repository files, with
   no upload; a local demo, not a verified live deployment.
-- Proof: ./PROOF.md - what the page can prove, claim by claim, and what would falsify it.
-- Ecosystem map: ./ECOSISTEMA.md — which projects only make sense connected, and the entry point of
+- Proof: [Proof](./PROOF.md) — what the page can prove, claim by claim, and what would falsify it.
+- Ecosystem map: [Ecosystem map](./ECOSISTEMA.md) — which projects only make sense connected, and the entry point of
   each, checked with curl.
 
 Private, archived and experimental work is **labelled unverified** in this page and does not count as
@@ -260,7 +260,6 @@ Adaptive resolution and tiered post-processing are rules, not decorations: the
 visuals must stay fluid on integrated graphics.
 
 Engineering entry points: [belentani-java-lab](https://github.com/belentani7/belentani-java-lab) ·
-[belentani-omega-java-backend](https://github.com/belentani7/belentani-omega-java-backend) ·
 [belentani-java-platform](https://github.com/belentani7/belentani-java-platform) ·
 [skills-registry](https://github.com/belentani7/skills-registry) ·
 [belentani-forge](https://github.com/belentani7/belentani-forge) ·
