@@ -88,7 +88,7 @@ Java 21 / Spring Boot · WebGL2 / Three.js · GLSL · React / TypeScript · Pyth
 | entrenador-jorge-bcn | [GitHub](https://github.com/belentani7/entrenador-jorge-bcn) | [Open website](https://belentani.es/entrenador-jorge-bcn/) |
 | assurance-pvcu | [GitHub](https://github.com/belentani7/assurance-pvcu) | [Open website](https://belentani.es/assurance-pvcu/) |
 
-HTTP availability is not a functional, security or production-readiness certification. Private and archived repositories are excluded.
+**Link check — 2026-12-14:** 30 of 50 configured public project homepages returned HTTP 200. Other endpoints were not confirmed by this check. HTTP availability is not a functional, security or production-readiness certification. Private and archived repositories are excluded.
 <!-- BELENTANI-PORTFOLIO-2026 END -->
 
 ## Professional opportunities
