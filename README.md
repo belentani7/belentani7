@@ -242,3 +242,30 @@ labelled form controls, resolvable links, a 300 kB budget per document, zero
 third-party requests, byte-identical root/`docs/` mirrors and a sitemap that
 only lists published documents. A green check is evidence that these hold — not
 evidence that the products described here are finished.
+
+## Update 2026-12-14 — HYPERGL stack & agent harness
+
+Local agent harness configured on this machine (DeepSeek Harness Desktop + CLI:
+[`@deepseek-ai/dsh`](https://www.npmjs.com/package/@deepseek-ai/dsh), multi-provider
+via environment variables — DeepSeek, OpenRouter, Google, NVIDIA, Groq — with a
+free-tier default model for cost control and `pwsh-sandbox` on Windows).
+
+Creative WebGL stack (npm versions verified 2026-12-14): [`three`](https://www.npmjs.com/package/three)
+0.187.0 · [`gsap`](https://www.npmjs.com/package/gsap) 3.15.1 ·
+[`postprocessing`](https://www.npmjs.com/package/postprocessing) 6.39.6 ·
+[`@react-three/fiber`](https://www.npmjs.com/package/@react-three/fiber) 9.8.2 ·
+[`@react-three/drei`](https://www.npmjs.com/package/@react-three/drei) 10.7.9 ·
+[`@tsparticles/engine`](https://www.npmjs.com/package/@tsparticles/engine) 4.6.0.
+Adaptive resolution and tiered post-processing are rules, not decorations: the
+visuals must stay fluid on integrated graphics.
+
+Engineering entry points: [belentani-java-lab](https://github.com/belentani7/belentani-java-lab) ·
+[belentani-omega-java-backend](https://github.com/belentani7/belentani-omega-java-backend) ·
+[belentani-java-platform](https://github.com/belentani7/belentani-java-platform) ·
+[skills-registry](https://github.com/belentani7/skills-registry) ·
+[belentani-forge](https://github.com/belentani7/belentani-forge) ·
+[belentani-webgl-engine](https://github.com/belentani7/belentani-webgl-engine) ·
+[belentani.es](https://belentani.es) ·
+[Artist Universe](https://belentani-artist-universe-1069303042759.europe-southwest1.run.app/) ·
+[Judas Experience](https://judas-experience.vercel.app/) ·
+[Zion](https://www.belentani.es/zion/)
