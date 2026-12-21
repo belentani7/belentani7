@@ -9,6 +9,21 @@
 
 I am an independent artist, composer and creative technologist based in Barcelona. I build digital products at the intersection of applied AI, evaluation, trustworthy agent systems and immersive creative experiences. My work spans Python, TypeScript, Java, WebGL, accessible interfaces and multilingual educational tools.
 
+## Recruiter snapshot
+
+**Trust & Safety operator turned AI systems builder.** 7+ years protecting global platforms (Meta ecosystem, TELUS Digital) and now shipping production AI systems solo - the rare profile that has both operated trust & safety at scale and engineered the systems that automate it.
+
+| Proof point | Evidence |
+| --- | --- |
+| Trust & Safety at global scale | 50,000+ moderation cases across 6 languages - Google Search Project (TELUS Digital / Meta) |
+| Multi-LLM engineering | 12+ providers integrated in production (OpenAI, Anthropic, Google, Groq, DeepSeek, NVIDIA...) - routing, fallback chains, AES-256-GCM key storage |
+| Autonomous agent systems | 6 production-grade systems - 130+ tests - CI/CD with GitHub Actions - FastAPI / Next.js / Java 21 / Spring Boot |
+| Creative WebGL engineering | kepler: 200,000 particles in one draw call, measured 60 fps on Intel UHD 620 - Three.js + GLSL + GSAP |
+| Brand with a real audience | 36M+ music streams as recording artist - 12 published technical articles - 44+ projects shipped |
+
+**Open to:** Applied AI - LLM Evaluation - Trust & Safety Engineering - AI Safety, in Barcelona / hybrid / remote. Contact: [belentani7studio@proton.com](mailto:belentani7studio@proton.com)
+
+
 São Paulo · Barcelona · Portuguese / Spanish / Catalan / English
 
 **ES ·** Ingeniero de IA y backend Java: puertas de evaluación, Trust & Safety y agentes auditables, con experiencias creativas en WebGL.
