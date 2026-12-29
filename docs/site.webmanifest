@@ -1,0 +1,11 @@
+{
+  "name": "Belentani7",
+  "short_name": "Belentani7",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "lang": "es",
+  "icons": []
+}
